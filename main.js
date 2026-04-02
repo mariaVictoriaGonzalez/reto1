@@ -15,3 +15,4 @@ if (nombre === null) {
   let edad_modificada = edad + 10;
   console.log(`Dentro de 10 años tu edad sera: ${edad_modificada}.`);
 }
+
